@@ -35,7 +35,7 @@ const APPS = [
       features: [
         "실행 즉시 카메라 자동 스캔 (1x·2x·3x 줌, 손전등, 갤러리 지원)",
         "연결 도메인 미리보기 및 .apk 설치 링크 2중 보안 경고",
-        "6가지 QR 코드 만들기 및 기기 내 안전한 기록·즐겨찾기 관리"
+        "간편 QR 코드 만들기 및 기기 내 안전한 기록·즐겨찾기 관리"
       ]
     },
     en: {
@@ -45,7 +45,7 @@ const APPS = [
       features: [
         "Instant camera scan on launch with 1x/2x/3x zoom, flash, and gallery support",
         "Target domain preview and double warning alerts for .apk installer links",
-        "Easy 6-format QR generator with private on-device history and favorites"
+        "Easy QR generator with private on-device history and favorites"
       ]
     }
   },
