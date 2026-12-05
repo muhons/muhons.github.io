@@ -21,6 +21,35 @@ const I18N = {
 
 const APPS = [
   {
+    icon: "assets/icons/qrbarcode.png",
+    screenshot: {
+      ko: "assets/screenshots/qrbarcode_ko.png",
+      en: "assets/screenshots/qrbarcode_en.png"
+    },
+    packageId: "com.muhons.qrbarcode",
+    privacyUrl: "privacy_policy_qrbarcode.html",
+    ko: {
+      name: "QR · 바코드 스캔",
+      category: "도구",
+      desc: "앱을 열자마자 바로 인식하는 빠르고 안전한 QR 코드 · 바코드 스캐너 및 생성기입니다.",
+      features: [
+        "실행 즉시 카메라 자동 스캔 (1x·2x·3x 줌, 손전등, 갤러리 지원)",
+        "연결 도메인 미리보기 및 .apk 설치 링크 2중 보안 경고",
+        "6가지 QR 코드 만들기 및 기기 내 안전한 기록·즐겨찾기 관리"
+      ]
+    },
+    en: {
+      name: "QR & Barcode Scanner",
+      category: "Tools",
+      desc: "A fast, clean QR code and barcode scanner & generator that works the moment you open it.",
+      features: [
+        "Instant camera scan on launch with 1x/2x/3x zoom, flash, and gallery support",
+        "Target domain preview and double warning alerts for .apk installer links",
+        "Easy 6-format QR generator with private on-device history and favorites"
+      ]
+    }
+  },
+  {
     icon: "assets/icons/easyshift.png",
     screenshot: {
       ko: "assets/screenshots/easyshift_ko.png",
@@ -29,7 +58,7 @@ const APPS = [
     packageId: "com.muhons.easyshift",
     privacyUrl: "privacy_policy_easyshift.html",
     ko: {
-      name: "쉬운 교대근무 (Easy Shift)",
+      name: "쉬운 교대근무",
       category: "생산성 / 일정",
       desc: "교대근무 패턴과 근무 일정을 캘린더에서 한눈에 확인하고 관리하는 앱입니다.",
       features: [
@@ -58,7 +87,7 @@ const APPS = [
     packageId: "com.muhons.easypedometer",
     privacyUrl: "privacy_policy_easypedometer.html",
     ko: {
-      name: "만보기 (Easy Pedometer)",
+      name: "만보기",
       category: "건강 / 피트니스",
       desc: "매일의 걸음 수를 간편하게 측정하고 기록하는 만보기 앱입니다.",
       features: [
@@ -79,35 +108,6 @@ const APPS = [
     }
   },
   {
-    icon: "assets/icons/easyconverter.png",
-    screenshot: {
-      ko: "assets/screenshots/easyconverter_ko.png",
-      en: "assets/screenshots/easyconverter_en.png"
-    },
-    packageId: "com.muhons.easyconverter",
-    privacyUrl: "privacy_policy_easyconverter.html",
-    ko: {
-      name: "단위 변환 (Easy Converter)",
-      category: "유틸리티",
-      desc: "길이, 무게, 온도 등 다양한 단위를 빠르고 쉽게 변환합니다.",
-      features: [
-        "길이, 무게, 넓이, 부피, 온도 등 핵심 단위 지원",
-        "입력과 동시에 실시간 변환 결과 제공",
-        "직관적이고 깔끔한 화면 구성"
-      ]
-    },
-    en: {
-      name: "Easy Converter",
-      category: "Utilities",
-      desc: "Convert length, weight, temperature, and everyday units quickly.",
-      features: [
-        "Supports length, weight, area, volume, temperature, and more",
-        "Instant conversion results as you type",
-        "Clean and intuitive interface"
-      ]
-    }
-  },
-  {
     icon: "assets/icons/ledscroll.png",
     screenshot: {
       ko: "assets/screenshots/ledscroll_ko.png",
@@ -116,7 +116,7 @@ const APPS = [
     packageId: "com.muhons.ledscroll",
     privacyUrl: "privacy_policy_ledscroll.html",
     ko: {
-      name: "전광판 (LED Scroll)",
+      name: "전광판",
       category: "엔터테인먼트 / 도구",
       desc: "원하는 문구를 크게 띄워 보여주는 LED 전광판 앱입니다.",
       features: [
@@ -137,6 +137,35 @@ const APPS = [
     }
   },
   {
+    icon: "assets/icons/easyconverter.png",
+    screenshot: {
+      ko: "assets/screenshots/easyconverter_ko.png",
+      en: "assets/screenshots/easyconverter_en.png"
+    },
+    packageId: "com.muhons.easyconverter",
+    privacyUrl: "privacy_policy_easyconverter.html",
+    ko: {
+      name: "단위 변환",
+      category: "유틸리티",
+      desc: "길이, 무게, 온도 등 다양한 단위를 빠르고 쉽게 변환합니다.",
+      features: [
+        "길이, 무게, 넓이, 부피, 온도 등 핵심 단위 지원",
+        "입력과 동시에 실시간 변환 결과 제공",
+        "직관적이고 깔끔한 화면 구성"
+      ]
+    },
+    en: {
+      name: "Easy Converter",
+      category: "Utilities",
+      desc: "Convert length, weight, temperature, and everyday units quickly.",
+      features: [
+        "Supports length, weight, area, volume, temperature, and more",
+        "Instant conversion results as you type",
+        "Clean and intuitive interface"
+      ]
+    }
+  },
+  {
     icon: "assets/icons/smartlight.png",
     screenshot: {
       ko: "assets/screenshots/smartlight_ko.png",
@@ -145,7 +174,7 @@ const APPS = [
     packageId: "com.muhons.easylight",
     privacyUrl: "privacy_policy_smartlight.html",
     ko: {
-      name: "손전등 (Smart Light)",
+      name: "손전등",
       category: "도구",
       desc: "어두운 곳에서 즉시 켜고 끌 수 있는 가볍고 빠른 손전등입니다.",
       features: [
@@ -174,7 +203,7 @@ const APPS = [
     packageId: "com.muhons.easymagnifier",
     privacyUrl: "privacy_policy_easymagnifier.html",
     ko: {
-      name: "돋보기 (Easy Magnifier)",
+      name: "돋보기",
       category: "도구",
       desc: "작은 글씨나 사물을 크게 확대해서 볼 수 있는 돋보기 앱입니다.",
       features: [
@@ -203,7 +232,7 @@ const APPS = [
     packageId: "com.muhons.easycounter",
     privacyUrl: "privacy_policy_easycounter.html",
     ko: {
-      name: "카운터 (Easy Counter)",
+      name: "카운터",
       category: "기타",
       desc: "터치 한 번으로 숫자를 세고 관리할 수 있는 간편 카운터입니다.",
       features: [
@@ -232,7 +261,7 @@ const APPS = [
     packageId: "com.muhons.easylevel",
     privacyUrl: "privacy_policy_easylevel.html",
     ko: {
-      name: "수평계 (Easy Level)",
+      name: "수평계",
       category: "기타",
       desc: "기울기와 수평을 직관적으로 확인할 수 있는 수평계 앱입니다.",
       features: [
