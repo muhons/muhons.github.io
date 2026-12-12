@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Sudoku Garden</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            color: #2B2D42;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 24px 16px;
+            background-color: #F6F1E7;
+        }
+        .container {
+            background-color: #FFFDF8;
+            padding: 36px 32px;
+            border-radius: 16px;
+            border: 1px solid #DDD4C3;
+            box-shadow: 0 2px 10px rgba(43, 45, 66, 0.06);
+        }
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .lang-btn {
+            display: inline-block;
+            padding: 6px 14px;
+            font-size: 13px;
+            border-radius: 20px;
+            margin-left: 6px;
+            border: 1px solid #CBD5E0;
+            background-color: #FFFFFF;
+            color: #4A5568;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .lang-btn.active {
+            background-color: #2F9E8F;
+            color: #FFFFFF;
+            border-color: #2F9E8F;
+        }
+        h1 {
+            font-size: 24px;
+            color: #2B2D42;
+            border-bottom: 2px solid #2F9E8F;
+            padding-bottom: 12px;
+            margin-top: 0;
+        }
+        h2 {
+            font-size: 18px;
+            color: #207A6E;
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #3D405B;
+        }
+        ul {
+            padding-left: 20px;
+            margin-top: 6px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight-box {
+            background-color: #EBF7F4;
+            border-left: 4px solid #2F9E8F;
+            padding: 14px 16px;
+            border-radius: 6px;
+            margin: 18px 0;
+            font-size: 14px;
+            color: #1B5E54;
+        }
+        .footer {
+            margin-top: 36px;
+            padding-top: 18px;
+            border-top: 1px solid #E5DEC9;
+            font-size: 13px;
+            color: #6B6E7D;
+            text-align: center;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="lang-switch">
+        <button id="btn-en" class="lang-btn active" onclick="switchLang('en')">English</button>
+        <button id="btn-ko" class="lang-btn" onclick="switchLang('ko')">한국어</button>
+    </div>
+
+    <div id="content-en">
+        <h1>Privacy Policy</h1>
+        <p><strong>App Name:</strong> Sudoku Garden<br>
+           <strong>Developer:</strong> muhons<br>
+           <strong>Effective Date:</strong> December 12, 2026</p>
+
+        <div class="highlight-box">
+            <strong>Summary:</strong> Sudoku Garden does not require account registration, login, or any dangerous runtime permissions (such as camera, location, contacts, microphone, or external storage). We do not collect, store, or transmit any personally identifiable information (PII). All puzzle progress, statistics, and preferences are stored locally on your device. Non-personally identifiable device information may be processed by official Google SDKs solely for advertisement delivery (Google AdMob).
+        </div>
+
+        <h2>1. Information We Collect and Local Storage</h2>
+        <p>This application does not directly collect or store any personally identifiable information (PII).</p>
+        <ul>
+            <li><strong>No Sensitive Permissions:</strong> We do not request access to contacts, photos, storage, microphone, camera, or precise location.</li>
+            <li><strong>Network Access (INTERNET &amp; ACCESS_NETWORK_STATE):</strong> Used solely to load and display Google AdMob banner and user-initiated rewarded advertisements.</li>
+            <li><strong>Local Game Data:</strong> In-progress puzzle states (<code>game_classic.json</code>, <code>game_daily.json</code>), play statistics, daily challenge records, and user preferences (<code>SharedPreferences</code>) are saved strictly inside your device's private app storage and are permanently deleted upon uninstallation.</li>
+        </ul>
+
+        <h2>2. Third-Party Services (Google AdMob &amp; Google Play)</h2>
+        <p>The app integrates the Google Mobile Ads SDK (AdMob) to display top banner ads and optional user-initiated rewarded ads (extra hints or mistake-limit revival), as well as the Google Play In-App Review API. Google may automatically process non-personally identifiable diagnostic data, including:</p>
+        <ul>
+            <li>Google Advertising ID (AAID)</li>
+            <li>Coarse IP-based location and network status</li>
+            <li>Device model, OS version, and ad interaction logs</li>
+        </ul>
+        <p>For more information, please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+        <h2>3. Data Retention and Deletion</h2>
+        <p>Sudoku Garden does not operate external user databases or game servers. All locally stored puzzle progress and settings are deleted immediately when you uninstall the application.</p>
+
+        <h2>4. Children's Privacy</h2>
+        <p>We do not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction). Because the app has no user accounts or personal data inputs, no personal data is gathered from any user.</p>
+
+        <h2>5. Contact Us</h2>
+        <p>If you have any questions regarding this Privacy Policy, please contact:</p>
+        <ul>
+            <li><strong>Developer:</strong> muhons</li>
+            <li><strong>Email:</strong> <a href="mailto:muhons@gmail.com">muhons@gmail.com</a></li>
+        </ul>
+    </div>
+
+    <div id="content-ko" class="hidden">
+        <h1>개인정보처리방침</h1>
+        <p><strong>앱 이름:</strong> 스도쿠 가든<br>
+           <strong>개발자:</strong> muhons<br>
+           <strong>시행일자:</strong> 2026년 12월 12일</p>
+
+        <div class="highlight-box">
+            <strong>요약:</strong> 스도쿠 가든은 회원가입이나 로그인을 요구하지 않으며, 카메라·위치·연락처·저장소·마이크 등 민감한 권한을 전혀 사용하지 않습니다. 이용자의 개인식별정보(PII)를 직접 수집·보관·외부 전송하지 않으며, 모든 퍼즐 진행 상태와 기록은 기기 내부에만 저장됩니다. 무료 서비스 유지를 위한 광고 송출(Google AdMob)에 한해 구글 공식 SDK가 비식별 기기 정보를 자동 처리할 수 있습니다.
+        </div>
+
+        <h2>1. 개인정보의 처리 목적 및 로컬 저장 항목</h2>
+        <p>본 앱은 이용자의 개인식별정보를 직접 수집하거나 외부 서버에 저장하지 않습니다.</p>
+        <ul>
+            <li><strong>민감한 권한 요구 없음:</strong> 카메라, 연락처, 사진, 외부 저장소, 마이크, 정밀 위치 등 개인정보 접근 권한을 요청하지 않습니다.</li>
+            <li><strong>네트워크 권한 (INTERNET, ACCESS_NETWORK_STATE):</strong> Google AdMob 상단 배너 광고 및 사용자가 직접 선택한 보상형 광고 송출을 위해서만 사용됩니다.</li>
+            <li><strong>기기 내부 저장 데이터:</strong> 진행 중인 게임 상태(<code>game_classic.json</code>, <code>game_daily.json</code>), 난이도별 통계, 일일 챌린지 기록 및 앱 설정(<code>SharedPreferences</code>)만 앱 내부 전용 공간에 저장되며, 앱 삭제 시 즉시 영구 삭제됩니다.</li>
+        </ul>
+
+        <h2>2. 제3자 서비스 및 SDK 안내 (Google AdMob · Google Play)</h2>
+        <p>본 앱은 무료 제공을 위해 구글 모바일 광고 SDK(상단 배너 및 사용자 선택형 보상형 광고)와 Google Play 인앱 리뷰 API를 사용합니다. 구글은 관련 법령 및 정책에 따라 아래와 같은 비식별 진단 데이터를 자동으로 처리할 수 있습니다.</p>
+        <ul>
+            <li>구글 광고 식별자 (Google Advertising ID)</li>
+            <li>대략적인 IP 기반 지역 및 네트워크 연결 상태</li>
+            <li>기기 모델명, OS 버전, 광고 노출·상호작용 로그</li>
+        </ul>
+        <p>자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">구글 개인정보처리방침</a>에서 확인하실 수 있습니다.</p>
+
+        <h2>3. 보유 기간 및 파기 방법</h2>
+        <p>개발자는 별도의 회원 데이터베이스나 게임 서버를 운영하지 않습니다. 기기 내부에 저장된 모든 퍼즐 진행 데이터와 설정은 사용자가 앱을 삭제하는 즉시 기기에서 완전히 파기됩니다.</p>
+
+        <h2>4. 아동의 개인정보 보호</h2>
+        <p>본 앱은 회원가입이나 개인정보 입력 절차 없이 오프라인에서도 즐길 수 있는 퍼즐 게임으로, 만 14세 미만 아동을 포함한 모든 이용자의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+        <h2>5. 문의처</h2>
+        <p>개인정보처리방침과 관련한 문의 사항은 아래 이메일로 연락해 주세요.</p>
+        <ul>
+            <li><strong>개발자:</strong> muhons</li>
+            <li><strong>이메일:</strong> <a href="mailto:muhons@gmail.com">muhons@gmail.com</a></li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 muhons. All rights reserved.
+    </div>
+</div>
+
+<script>
+    function switchLang(lang) {
+        var enDiv = document.getElementById('content-en');
+        var koDiv = document.getElementById('content-ko');
+        var btnEn = document.getElementById('btn-en');
+        var btnKo = document.getElementById('btn-ko');
+        if (lang === 'ko') {
+            enDiv.classList.add('hidden');
+            koDiv.classList.remove('hidden');
+            btnEn.classList.remove('active');
+            btnKo.classList.add('active');
+            document.documentElement.lang = 'ko';
+            document.title = '개인정보처리방침 - 스도쿠 가든';
+        } else {
+            koDiv.classList.add('hidden');
+            enDiv.classList.remove('hidden');
+            btnKo.classList.remove('active');
+            btnEn.classList.add('active');
+            document.documentElement.lang = 'en';
+            document.title = 'Privacy Policy - Sudoku Garden';
+        }
+    }
+
+    (function detectInitialLang() {
+        var langs = navigator.languages && navigator.languages.length
+            ? navigator.languages
+            : [navigator.language || navigator.userLanguage || 'en'];
+        for (var i = 0; i < langs.length; i++) {
+            if (langs[i] && langs[i].toLowerCase().indexOf('ko') === 0) {
+                switchLang('ko');
+                return;
+            }
+        }
+        switchLang('en');
+    })();
+</script>
+</body>
+</html>

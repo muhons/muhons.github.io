@@ -21,6 +21,35 @@ const I18N = {
 
 const APPS = [
   {
+    icon: "assets/icons/glucocalendar.png",
+    screenshot: {
+      ko: "assets/screenshots/glucocalendar_ko.png",
+      en: "assets/screenshots/glucocalendar_en.png"
+    },
+    packageId: "com.muhons.glucocalendar",
+    privacyUrl: "privacy_policy_glucocalendar.html",
+    ko: {
+      name: "혈당 달력",
+      category: "건강 / 피트니스",
+      desc: "매일의 혈당 수치를 캘린더에 간편하게 기록하고 추이를 확인하는 앱입니다.",
+      features: [
+        "공복·식전·식후 혈당 간편 기록 및 캘린더 한눈에 보기",
+        "기간별 혈당 변화 그래프 및 통계 확인",
+        "블루투스 혈당계 연동 및 기기 내 안전한 데이터 보관"
+      ]
+    },
+    en: {
+      name: "GlucoCalendar",
+      category: "Health & Fitness",
+      desc: "Easily log your daily blood sugar levels on a calendar and track trends.",
+      features: [
+        "Quick fasting, pre-meal, and post-meal glucose logging",
+        "Visual calendar overview and trend statistics",
+        "Bluetooth glucometer support with safe local storage"
+      ]
+    }
+  },
+  {
     icon: "assets/icons/qrbarcode.png",
     screenshot: {
       ko: "assets/screenshots/qrbarcode_ko.png",
