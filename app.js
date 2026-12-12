@@ -21,6 +21,35 @@ const I18N = {
 
 const APPS = [
   {
+    icon: "assets/icons/sudokugarden.png",
+    screenshot: {
+      ko: "assets/screenshots/sudokugarden_ko.png",
+      en: "assets/screenshots/sudokugarden_en.png"
+    },
+    packageId: "com.muhons.sudokugarden",
+    privacyUrl: "privacy_policy_sudokugarden.html",
+    ko: {
+      name: "스도쿠 가든",
+      category: "게임 / 퍼즐",
+      desc: "편안한 분위기 속에서 두뇌를 깨우는 깔끔한 스도쿠 퍼즐 게임입니다.",
+      features: [
+        "초급부터 전문가까지 다양한 난이도 제공",
+        "메모 모드, 힌트, 실수 체크 등 편리한 플레이 기능",
+        "눈이 편안한 다크 모드 및 깔끔한 디자인"
+      ]
+    },
+    en: {
+      name: "Sudoku Garden",
+      category: "Games / Puzzle",
+      desc: "A clean and relaxing Sudoku puzzle game to train your brain.",
+      features: [
+        "Multiple difficulty levels from beginner to expert",
+        "Helpful notes mode, hints, and mistake checking",
+        "Eye-friendly dark mode and clean interface"
+      ]
+    }
+  },
+  {
     icon: "assets/icons/glucocalendar.png",
     screenshot: {
       ko: "assets/screenshots/glucocalendar_ko.png",
