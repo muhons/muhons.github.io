@@ -21,6 +21,35 @@ const I18N = {
 
 const APPS = [
   {
+    icon: "assets/icons/colorpour.png",
+    screenshot: {
+      ko: "assets/screenshots/colorpour_ko.png",
+      en: "assets/screenshots/colorpour_en.png"
+    },
+    packageId: "com.muhons.colorpour",
+    privacyUrl: "privacy_policy_colorpour.html",
+    ko: {
+      name: "컬러 푸어",
+      category: "게임 / 퍼즐",
+      desc: "같은 색깔의 물을 병에 맞춰 채우는 시원하고 중독성 있는 워터 소트 퍼즐 게임입니다.",
+      features: [
+        "한 손가락으로 즐기는 직관적인 원터치 플레이",
+        "단계별로 점점 깊어지는 수많은 퍼즐 스테이지",
+        "되돌리기·빈 병 추가 등 막힘없는 편의 기능"
+      ]
+    },
+    en: {
+      name: "Color Pour",
+      category: "Games / Puzzle",
+      desc: "A refreshing and addictive water sort puzzle game where you match colors into bottles.",
+      features: [
+        "Intuitive one-finger tap controls",
+        "Hundreds of progressively challenging puzzle levels",
+        "Helpful undo and extra bottle options when stuck"
+      ]
+    }
+  },
+  {
     icon: "assets/icons/sudokugarden.png",
     screenshot: {
       ko: "assets/screenshots/sudokugarden_ko.png",
