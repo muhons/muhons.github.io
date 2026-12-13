@@ -79,6 +79,35 @@ const APPS = [
     }
   },
   {
+    icon: "assets/icons/minesweeper.png",
+    screenshot: {
+      ko: "assets/screenshots/minesweeper_ko.png",
+      en: "assets/screenshots/minesweeper_en.png"
+    },
+    packageId: "com.muhons.minesweeper",
+    privacyUrl: "privacy_policy_minesweeper.html",
+    ko: {
+      name: "지뢰찾기",
+      category: "게임 / 퍼즐",
+      desc: "클래식한 지뢰찾기의 재미를 모바일에서 깔끔하고 쾌적하게 즐기는 퍼즐 게임입니다.",
+      features: [
+        "초급·중급·고급 등 다양한 난이도와 맵 크기 지원",
+        "깃발 꽂기·열기 전환 및 확대/축소로 편리한 터치 조작",
+        "최단 기록 저장 및 통계 확인 기능"
+      ]
+    },
+    en: {
+      name: "Minesweeper",
+      category: "Games / Puzzle",
+      desc: "Enjoy the classic Minesweeper puzzle experience with clean, modern mobile controls.",
+      features: [
+        "Multiple difficulty levels and board sizes",
+        "Easy flag/dig toggle and smooth zoom controls",
+        "Best time records and play statistics"
+      ]
+    }
+  },
+  {
     icon: "assets/icons/glucocalendar.png",
     screenshot: {
       ko: "assets/screenshots/glucocalendar_ko.png",
