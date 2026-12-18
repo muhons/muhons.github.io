@@ -21,6 +21,7 @@ const I18N = {
 
 const APPS = [
   {
+    hidden: true,
     icon: "assets/icons/colorpour.png",
     screenshot: {
       ko: "assets/screenshots/colorpour_ko.png",
@@ -440,7 +441,7 @@ function closeModal() {
 function renderApps(lang) {
   const grid = document.getElementById("app-grid");
   const t = I18N[lang];
-  grid.innerHTML = APPS.map((app) => {
+  grid.innerHTML = APPS.filter((app) => !app.hidden).map((app) => {
     const info = app[lang];
     const storeUrl = `https://play.google.com/store/apps/details?id=${app.packageId}`;
     const shotUrl = typeof app.screenshot === "string" ? app.screenshot : app.screenshot[lang];
