@@ -21,6 +21,64 @@ const I18N = {
 
 const APPS = [
   {
+    icon: "assets/icons/sleeprain.png",
+    screenshot: {
+      ko: "assets/screenshots/sleeprain_ko.png",
+      en: "assets/screenshots/sleeprain_en.png"
+    },
+    packageId: "com.muhons.sleeprain",
+    privacyUrl: "privacy_policy_sleeprain.html",
+    ko: {
+      name: "수면 빗소리",
+      category: "건강 / 수면",
+      desc: "빗소리, 자연의 소리, 백색소음을 자유롭게 믹스해 깊은 숙면과 휴식을 돕는 사운드 믹서 앱입니다.",
+      features: [
+        "12가지 고음질 자연음·백색소음 자유 믹싱 및 개별 볼륨 조절",
+        "화면 꺼짐·백그라운드 연속 재생 및 상단 알림바 제어 지원",
+        "30초 부드러운 페이드아웃 수면 타이머 및 5가지 원터치 프리셋"
+      ]
+    },
+    en: {
+      name: "Sleep Rain",
+      category: "Health & Sleep",
+      desc: "Mix rain, nature sounds, and white noise freely to support deep sleep and relaxation.",
+      features: [
+        "Mix 12 soothing nature and pure noise sounds with individual sliders",
+        "Continuous screen-off & background playback with notification controls",
+        "Gentle 30-second fade-out sleep timer and 5 one-tap presets"
+      ]
+    }
+  },
+  {
+    icon: "assets/icons/prospeed.png",
+    screenshot: {
+      ko: "assets/screenshots/prospeed_ko.png",
+      en: "assets/screenshots/prospeed_en.png"
+    },
+    packageId: "com.muhons.prospeed",
+    privacyUrl: "privacy_policy_prospeed.html",
+    ko: {
+      name: "GPS 속도계",
+      category: "도구 / 내비게이션",
+      desc: "운전 중 한눈에 읽히는 초대형 디지털·아날로그·야간 앞유리 HUD GPS 속도계 앱입니다.",
+      features: [
+        "디지털·아날로그·야간 앞유리 반전 HUD 3가지 계기판 모드",
+        "km/h · mph · knots 원터치 전환 및 세로·가로 자동 회전 최적화",
+        "오경보를 줄인 과속 경고 및 기기 내 주행 거리·기록 자동 저장"
+      ]
+    },
+    en: {
+      name: "GPS Speedometer",
+      category: "Tools & Navigation",
+      desc: "High-visibility offline GPS speedometer with Digital, Analog, and Night Windshield HUD modes.",
+      features: [
+        "3 dashboard modes: Digital, Analog gauge, and mirror-flip Night HUD",
+        "One-tap unit switch (km/h, mph, knots) & portrait/landscape support",
+        "Accurate overspeed alert and local trip odometer auto-save"
+      ]
+    }
+  },
+  {
     hidden: true,
     icon: "assets/icons/colorpour.png",
     screenshot: {
