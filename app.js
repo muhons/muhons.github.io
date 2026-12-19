@@ -79,7 +79,6 @@ const APPS = [
     }
   },
   {
-    hidden: true,
     icon: "assets/icons/colorpour.png",
     screenshot: {
       ko: "assets/screenshots/colorpour_ko.png",
