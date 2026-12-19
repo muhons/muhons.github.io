@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Sleep Rain (수면 빗소리)</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            color: #333333;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 24px 16px;
+            background-color: #f4f6fa;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 36px 32px;
+            border-radius: 14px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+        }
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .lang-btn {
+            display: inline-block;
+            padding: 6px 14px;
+            font-size: 13px;
+            border-radius: 20px;
+            text-decoration: none;
+            margin-left: 6px;
+            border: 1px solid #cbd5e0;
+            background-color: #ffffff;
+            color: #4a5568;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .lang-btn.active {
+            background-color: #2B59FF;
+            color: #ffffff;
+            border-color: #2B59FF;
+        }
+        h1 {
+            font-size: 24px;
+            color: #111827;
+            border-bottom: 2px solid #2B59FF;
+            padding-bottom: 12px;
+            margin-top: 0;
+        }
+        h2 {
+            font-size: 18px;
+            color: #1f2937;
+            margin-top: 28px;
+            margin-bottom: 10px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #4b5563;
+        }
+        ul {
+            padding-left: 22px;
+            margin-top: 6px;
+        }
+        .footer {
+            margin-top: 36px;
+            padding-top: 18px;
+            border-top: 1px solid #e5e7eb;
+            font-size: 13px;
+            color: #6b7280;
+            text-align: center;
+        }
+        .section-ko { display: none; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="lang-switch">
+        <button class="lang-btn active" id="btnEn" onclick="switchLang('en')">English</button>
+        <button class="lang-btn" id="btnKo" onclick="switchLang('ko')">한국어</button>
+    </div>
+
+    <!-- ENGLISH SECTION -->
+    <div id="sectionEn" class="section-en">
+        <h1>Privacy Policy for Sleep Rain</h1>
+        <p><strong>Effective Date:</strong> December 19, 2026</p>
+        <p><strong>Developer:</strong> muhons</p>
+        <p><strong>Contact Email:</strong> <a href="mailto:muhons@gmail.com">muhons@gmail.com</a></p>
+
+        <p>Welcome to <strong>Sleep Rain</strong> ("App"). This Privacy Policy explains how our App handles your information. Our core principle is 100% local-first privacy: no account or sign-in is required, and all your custom sound mixes and settings remain strictly on your device.</p>
+
+        <h2>1. Information We Handle (100% Local Storage)</h2>
+        <p><strong>Sleep Rain does NOT collect, transmit, or sell personally identifiable information (PII) to developer servers.</strong></p>
+        <ul>
+            <li>No user account, registration, or login is required.</li>
+            <li>We do NOT collect names, email addresses, phone numbers, microphone recordings, location data, or contacts.</li>
+            <li>Your custom sound mixes, individual volume preferences, and app settings are stored exclusively on your own device (Android SharedPreferences) and are never uploaded to external servers.</li>
+        </ul>
+
+        <h2>2. Device Permissions Used</h2>
+        <p>The App requests only the minimal permissions needed to provide uninterrupted background sleep audio:</p>
+        <ul>
+            <li><strong>FOREGROUND_SERVICE &amp; FOREGROUND_SERVICE_MEDIA_PLAYBACK:</strong> Used solely to keep sleep rain and ambient sounds playing smoothly in the background when the screen turns off or you switch apps.</li>
+            <li><strong>POST_NOTIFICATIONS (Optional):</strong> Used to display the media playback control notification bar (Play/Pause/Stop) while audio is playing. Audio playback continues normally even if you decline this permission.</li>
+            <li><strong>WAKE_LOCK:</strong> Used strictly as a partial CPU wake lock so background audio does not stutter or stop while the device screen is turned off.</li>
+            <li><strong>INTERNET:</strong> Used to load banner advertisements provided by Google AdMob.</li>
+        </ul>
+
+        <h2>3. Third-Party Advertising (Google AdMob)</h2>
+        <p>To keep the App free for everyone, it displays a single top-anchored adaptive banner advertisement provided by <strong>Google AdMob</strong>. AdMob ads are muted at the app level so they never disturb your sleep sounds. Google AdMob may collect and process pseudonymous device identifiers (such as Android Advertising ID), diagnostic data, and ad interaction data in accordance with Google's Privacy Policy for ad serving, fraud prevention, and security.</p>
+        <p>For more information on how Google uses data, please visit: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Privacy &amp; Terms</a>.</p>
+
+        <h2>4. Data Retention and Deletion</h2>
+        <p>Because all saved sound mixes and settings are stored strictly locally on your device, you have full control over them. You can delete individual mixes within the App, or clear all stored data at any time by clearing the App's storage in Android system settings or uninstalling the App.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>The App is intended for a general audience (ages 13 and older) and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:muhons@gmail.com">muhons@gmail.com</a>.</p>
+    </div>
+
+    <!-- KOREAN SECTION -->
+    <div id="sectionKo" class="section-ko">
+        <h1>수면 빗소리 개인정보처리방침</h1>
+        <p><strong>시행일자:</strong> 2026년 12월 19일</p>
+        <p><strong>개발자:</strong> muhons</p>
+        <p><strong>문의 이메일:</strong> <a href="mailto:muhons@gmail.com">muhons@gmail.com</a></p>
+
+        <p><strong>수면 빗소리</strong>(이하 "앱")을 이용해 주셔서 감사합니다. 본 개인정보처리방침은 앱이 사용자의 정보를 어떻게 처리하는지 투명하게 안내합니다. 본 앱은 회원가입이나 로그인 없이 사용할 수 있으며, 사용자가 저장한 사운드 조합과 설정은 오직 사용자 기기 내부에만 안전하게 보관됩니다.</p>
+
+        <h2>1. 수집 및 처리하는 정보 (100% 기기 내 로컬 저장)</h2>
+        <p><strong>수면 빗소리는 개발자 서버로 개인식별정보(PII)를 수집, 전송하거나 제3자에게 판매하지 않습니다.</strong></p>
+        <ul>
+            <li>회원가입, 계정 생성, 로그인이 필요하지 않습니다.</li>
+            <li>이름, 이메일, 전화번호, 마이크 녹음, 위치 정보, 연락처 등을 일체 수집하지 않습니다.</li>
+            <li>사용자가 저장한 나만의 믹스, 개별 볼륨 설정, 앱 환경설정은 오직 사용자 스마트폰 내부(Android SharedPreferences)에만 저장되며 외부 서버로 전송되지 않습니다.</li>
+        </ul>
+
+        <h2>2. 앱에서 사용하는 기기 권한</h2>
+        <p>본 앱은 화면이 꺼져도 끊김 없는 수면 사운드 재생을 위해 꼭 필요한 최소한의 권한만 사용합니다.</p>
+        <ul>
+            <li><strong>FOREGROUND_SERVICE 및 FOREGROUND_SERVICE_MEDIA_PLAYBACK:</strong> 화면이 꺼지거나 다른 앱을 사용하는 동안에도 빗소리와 자연음이 끊기지 않고 백그라운드에서 재생되도록 유지합니다.</li>
+            <li><strong>POST_NOTIFICATIONS (선택 권한):</strong> 사운드 재생 중 상단 알림바에 미디어 제어(재생/일시정지/종료) 알림을 표시하기 위해 사용됩니다. 권한을 허용하지 않아도 앱 내 오디오 재생은 정상 동작합니다.</li>
+            <li><strong>WAKE_LOCK:</strong> 화면이 꺼진 상태에서 오디오 엔진이 끊기거나 중단되지 않도록 최소한의 백그라운드 CPU 동작을 유지합니다.</li>
+            <li><strong>INTERNET:</strong> Google AdMob 상단 배너 광고를 불러오기 위해 사용됩니다.</li>
+        </ul>
+
+        <h2>3. 제3자 광고 서비스 (Google AdMob)</h2>
+        <p>본 앱은 무료 제공을 위해 <strong>Google AdMob</strong> 상단 적응형 배너 광고 1종만 표시하며, 수면 사운드를 방해하지 않도록 앱 수준에서 광고 오디오를 음소거 처리합니다. Google AdMob은 광고 게재, 부정행위 방지 및 보안을 위해 Google 개인정보처리방침에 따라 광고 ID(Android Advertising ID), 진단 데이터, 광고 상호작용 정보 등 가명 처리된 기기 정보를 수집·처리할 수 있습니다.</p>
+        <p>Google의 데이터 처리 정책은 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 개인정보 보호 및 약관</a>에서 확인하실 수 있습니다.</p>
+
+        <h2>4. 데이터 보관 및 삭제</h2>
+        <p>모든 저장 믹스와 설정은 사용자 기기 내부에만 보관되므로 사용자가 직접 완전히 제어할 수 있습니다. 앱 내에서 개별 믹스를 삭제하거나, 안드로이드 설정의 앱 저장공간 삭제 또는 앱 제거를 통해 모든 데이터를 즉시 삭제할 수 있습니다.</p>
+
+        <h2>5. 아동의 개인정보 보호</h2>
+        <p>본 앱은 만 13세 이상 일반 이용자를 대상으로 하며, 만 13세 미만 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+
+        <h2>6. 개인정보처리방침의 변경</h2>
+        <p>본 방침이 변경되는 경우 이 페이지를 통해 수정된 내용과 시행일자를 공지합니다.</p>
+
+        <h2>7. 문의처</h2>
+        <p>개인정보처리방침과 관련한 문의사항은 <a href="mailto:muhons@gmail.com">muhons@gmail.com</a>으로 연락해 주시기 바랍니다.</p>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 muhons. All rights reserved.
+    </div>
+</div>
+
+<script>
+    function switchLang(lang) {
+        var en = document.getElementById('sectionEn');
+        var ko = document.getElementById('sectionKo');
+        var btnEn = document.getElementById('btnEn');
+        var btnKo = document.getElementById('btnKo');
+        if (lang === 'ko') {
+            en.style.display = 'none';
+            ko.style.display = 'block';
+            btnEn.classList.remove('active');
+            btnKo.classList.add('active');
+            document.documentElement.lang = 'ko';
+        } else {
+            en.style.display = 'block';
+            ko.style.display = 'none';
+            btnEn.classList.add('active');
+            btnKo.classList.remove('active');
+            document.documentElement.lang = 'en';
+        }
+    }
+    (function autoDetect() {
+        var userLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+        if (userLang.indexOf('ko') === 0) {
+            switchLang('ko');
+        }
+    })();
+</script>
+</body>
+</html>
