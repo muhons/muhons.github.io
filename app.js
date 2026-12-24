@@ -21,6 +21,64 @@ const I18N = {
 
 const APPS = [
   {
+    icon: "assets/icons/ratecalc.png",
+    screenshot: {
+      ko: "assets/screenshots/ratecalc_ko.png",
+      en: "assets/screenshots/ratecalc_en.png"
+    },
+    packageId: "com.muhons.ratecalc",
+    privacyUrl: "privacy_policy_ratecalc.html",
+    ko: {
+      name: "환율 계산기",
+      category: "도구 / 유틸리티",
+      desc: "전 세계 166개국 통화를 실시간·오프라인으로 동시에 비교하고 계산하는 환율 계산기입니다.",
+      features: [
+        "166개국 다중 통화 동시 비교 및 기준 통화 원터치 전환",
+        "비행기·오프라인 모드에서도 캐시된 최신 환율로 즉시 계산",
+        "내장 사칙연산·퍼센트(%) 키패드 및 사용자 지정 환율 지원"
+      ]
+    },
+    en: {
+      name: "Currency Converter",
+      category: "Tools / Utilities",
+      desc: "Fast, clean, and offline-ready currency converter supporting 166 world currencies.",
+      features: [
+        "Compare multiple currencies at once with one-tap base switching",
+        "Works 100% offline using locally cached daily exchange rates",
+        "Built-in calculator keypad (+ − × ÷ %) & custom rate spread"
+      ]
+    }
+  },
+  {
+    icon: "assets/icons/pdftool.png",
+    screenshot: {
+      ko: "assets/screenshots/pdftool_ko.png",
+      en: "assets/screenshots/pdftool_en.png"
+    },
+    packageId: "com.muhons.pdftool",
+    privacyUrl: "privacy_policy_pdftool.html",
+    ko: {
+      name: "PDF 도구",
+      category: "도구 / 생산성",
+      desc: "서버 전송 없이 기기 내에서 PDF 합치기, 분할, 이미지 변환을 처리하는 오프라인 PDF 유틸리티입니다.",
+      features: [
+        "여러 PDF를 하나로 합치기 및 페이지 썸네일 보고 분할·추출",
+        "사진을 A4 PDF로 변환하거나 PDF 페이지를 JPG·PNG로 저장",
+        "100% 오프라인 로컬 처리 및 저장소 권한 없이 안전한 파일 선택"
+      ]
+    },
+    en: {
+      name: "PDF Tool",
+      category: "Tools / Productivity",
+      desc: "Clean, fast, and 100% offline PDF utility to merge, split, and convert images & PDFs.",
+      features: [
+        "Merge multiple PDFs or visually extract and split pages",
+        "Convert gallery photos to PDF or export PDF pages to JPG/PNG",
+        "100% on-device offline processing with zero server uploads"
+      ]
+    }
+  },
+  {
     icon: "assets/icons/sleeprain.png",
     screenshot: {
       ko: "assets/screenshots/sleeprain_ko.png",
@@ -162,6 +220,35 @@ const APPS = [
         "Multiple difficulty levels and board sizes",
         "Easy flag/dig toggle and smooth zoom controls",
         "Best time records and play statistics"
+      ]
+    }
+  },
+  {
+    icon: "assets/icons/woodblock.png",
+    screenshot: {
+      ko: "assets/screenshots/woodblock_ko.png",
+      en: "assets/screenshots/woodblock_en.png"
+    },
+    packageId: "com.muhons.woodblock",
+    privacyUrl: "privacy_policy_woodblock.html",
+    ko: {
+      name: "우드 블록",
+      category: "게임 / 퍼즐",
+      desc: "따뜻한 원목 감성으로 즐기는 클래식 9×9 우드 블록 퍼즐 게임입니다.",
+      features: [
+        "클래식 무한 모드 · 어드벤처 100스테이지 · 일일 챌린지 제공",
+        "새로고침·3×3 폭탄 부스터 및 정교한 드래그 오프셋 조작",
+        "허니 오크·월넛·에메랄드 3가지 원목 테마 및 오프라인 지원"
+      ]
+    },
+    en: {
+      name: "Wood Block",
+      category: "Games / Puzzle",
+      desc: "A warm handcrafted 9x9 wooden block puzzle game playable anytime offline.",
+      features: [
+        "Classic mode, 100 Adventure stages, and Daily Challenge calendar",
+        "Smart drag offset with tactical Reroll & 3x3 Bomb boosters",
+        "3 cozy woodcraft themes (Oak, Walnut, Emerald) & acoustic audio"
       ]
     }
   },
