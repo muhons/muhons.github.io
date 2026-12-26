@@ -21,6 +21,64 @@ const I18N = {
 
 const APPS = [
   {
+    icon: "assets/icons/multitimer.png",
+    screenshot: {
+      ko: "assets/screenshots/multitimer_ko.png",
+      en: "assets/screenshots/multitimer_en.png"
+    },
+    packageId: "com.muhons.multitimer",
+    privacyUrl: "privacy_policy_multitimer.html",
+    ko: {
+      name: "멀티 타이머",
+      category: "도구 / 생산성",
+      desc: "요리·운동·공부를 위한 카운트다운, 인터벌, 스톱워치를 2열 보드에서 동시에 관리하는 앱입니다.",
+      features: [
+        "여러 타이머·인터벌·스톱워치 2열 동시 실행 및 그룹별 정리",
+        "반숙란·라면·타바타·뽀모도로 등 8종 원터치 프리셋 팩 내장",
+        "TTS 음성 안내(오디오 덕킹) 및 화면 꺼짐 백그라운드 알림 지원"
+      ]
+    },
+    en: {
+      name: "Multi Timer",
+      category: "Tools / Productivity",
+      desc: "Run multiple countdown timers, interval routines, and stopwatches simultaneously on a 2-column board.",
+      features: [
+        "Simultaneous 2-column board for timers, intervals & stopwatches",
+        "8 one-tap presets for cooking, Tabata HIIT & Pomodoro study",
+        "TTS voice alerts with audio ducking & background notifications"
+      ]
+    }
+  },
+  {
+    icon: "assets/icons/textscan.png",
+    screenshot: {
+      ko: "assets/screenshots/textscan_ko.png",
+      en: "assets/screenshots/textscan_en.png"
+    },
+    packageId: "com.muhons.textscan",
+    privacyUrl: "privacy_policy_textscan.html",
+    ko: {
+      name: "글자 스캔",
+      category: "도구 / 생산성",
+      desc: "사진·문서·영수증 속 글자를 서버 전송 없이 100% 오프라인으로 추출하는 OCR 스캐너입니다.",
+      features: [
+        "50개 이상 언어 자동 감지 및 100% 기기 내 오프라인 OCR 처리",
+        "영역 자르기·90° 회전 및 원터치 문장 줄바꿈 정리 지원",
+        "추출 텍스트 즉시 편집·전체 복사·공유·TXT 저장 및 기록 검색"
+      ]
+    },
+    en: {
+      name: "Text Scan",
+      category: "Tools / Productivity",
+      desc: "100% offline photo-to-text OCR scanner with zero server uploads and auto language detection.",
+      features: [
+        "Auto-detect 50+ languages completely offline on your device",
+        "Smart crop, 90° rotation, and one-tap broken line merging",
+        "Instant edit, copy, share, TXT export & local scan history"
+      ]
+    }
+  },
+  {
     icon: "assets/icons/ratecalc.png",
     screenshot: {
       ko: "assets/screenshots/ratecalc_ko.png",
@@ -249,6 +307,35 @@ const APPS = [
         "Classic mode, 100 Adventure stages, and Daily Challenge calendar",
         "Smart drag offset with tactical Reroll & 3x3 Bomb boosters",
         "3 cozy woodcraft themes (Oak, Walnut, Emerald) & acoustic audio"
+      ]
+    }
+  },
+  {
+    icon: "assets/icons/tripletile.png",
+    screenshot: {
+      ko: "assets/screenshots/tripletile_ko.png",
+      en: "assets/screenshots/tripletile_en.png"
+    },
+    packageId: "com.muhons.tripletile",
+    privacyUrl: "privacy_policy_tripletile.html",
+    ko: {
+      name: "트리플 타일",
+      category: "게임 / 퍼즐",
+      desc: "손에 가려지지 않는 상단 7칸 트레이로 즐기는 따뜻한 3타일 매치 힐링 퍼즐 게임입니다.",
+      features: [
+        "100% 솔버 검증된 200개 스테이지와 24종 선명한 감성 타일",
+        "보태니컬·베이커리·크리스탈·별빛 호수 4가지 챕터 테마 및 BGM",
+        "시간·하트 제한 및 강제 전면 광고 없이 오프라인 자유 플레이"
+      ]
+    },
+    en: {
+      name: "Triple Tile",
+      category: "Games / Puzzle",
+      desc: "A warm botanical 3-tile match puzzle game with a thumb-free top 7-slot bamboo tray.",
+      features: [
+        "200 solver-verified stages with 24 crisp illustrated tiles",
+        "4 unlockable scenic chapters & soothing puzzle BGM tracks",
+        "No timers, no energy limits, and full offline play anytime"
       ]
     }
   },
