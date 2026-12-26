@@ -4,7 +4,8 @@ const I18N = {
     hero_desc: "복잡함은 덜어내고 꼭 필요한 기능만 담은 안드로이드 유틸리티 앱을 만듭니다.",
     apps_title: "앱 목록",
     filter_all: "전체",
-    filter_app: "유틸리티 앱",
+    filter_tool: "도구",
+    filter_life: "생활",
     filter_game: "게임",
     store_btn: "Google Play",
     privacy_link: "개인정보처리방침",
@@ -16,7 +17,8 @@ const I18N = {
     hero_desc: "Lightweight Android utility apps focused on essential features without the clutter.",
     apps_title: "Apps",
     filter_all: "All",
-    filter_app: "Utility Apps",
+    filter_tool: "Tools",
+    filter_life: "Lifestyle",
     filter_game: "Games",
     store_btn: "Google Play",
     privacy_link: "Privacy Policy",
@@ -27,6 +29,7 @@ const I18N = {
 
 const APPS = [
   {
+    group: "tool",
     icon: "assets/icons/multitimer.png",
     screenshot: {
       ko: "assets/screenshots/multitimer_ko.png",
@@ -56,6 +59,7 @@ const APPS = [
     }
   },
   {
+    group: "tool",
     icon: "assets/icons/textscan.png",
     screenshot: {
       ko: "assets/screenshots/textscan_ko.png",
@@ -85,6 +89,7 @@ const APPS = [
     }
   },
   {
+    group: "game",
     icon: "assets/icons/tripletile.png",
     screenshot: {
       ko: "assets/screenshots/tripletile_ko.png",
@@ -114,6 +119,7 @@ const APPS = [
     }
   },
   {
+    group: "tool",
     icon: "assets/icons/ratecalc.png",
     screenshot: {
       ko: "assets/screenshots/ratecalc_ko.png",
@@ -143,6 +149,7 @@ const APPS = [
     }
   },
   {
+    group: "tool",
     icon: "assets/icons/pdftool.png",
     screenshot: {
       ko: "assets/screenshots/pdftool_ko.png",
@@ -172,6 +179,7 @@ const APPS = [
     }
   },
   {
+    group: "life",
     icon: "assets/icons/sleeprain.png",
     screenshot: {
       ko: "assets/screenshots/sleeprain_ko.png",
@@ -201,6 +209,7 @@ const APPS = [
     }
   },
   {
+    group: "life",
     icon: "assets/icons/prospeed.png",
     screenshot: {
       ko: "assets/screenshots/prospeed_ko.png",
@@ -230,6 +239,7 @@ const APPS = [
     }
   },
   {
+    group: "game",
     icon: "assets/icons/colorpour.png",
     screenshot: {
       ko: "assets/screenshots/colorpour_ko.png",
@@ -259,6 +269,7 @@ const APPS = [
     }
   },
   {
+    group: "game",
     icon: "assets/icons/sudokugarden.png",
     screenshot: {
       ko: "assets/screenshots/sudokugarden_ko.png",
@@ -288,6 +299,7 @@ const APPS = [
     }
   },
   {
+    group: "game",
     icon: "assets/icons/minesweeper.png",
     screenshot: {
       ko: "assets/screenshots/minesweeper_ko.png",
@@ -317,6 +329,7 @@ const APPS = [
     }
   },
   {
+    group: "game",
     icon: "assets/icons/woodblock.png",
     screenshot: {
       ko: "assets/screenshots/woodblock_ko.png",
@@ -346,6 +359,7 @@ const APPS = [
     }
   },
   {
+    group: "life",
     icon: "assets/icons/glucocalendar.png",
     screenshot: {
       ko: "assets/screenshots/glucocalendar_ko.png",
@@ -375,6 +389,7 @@ const APPS = [
     }
   },
   {
+    group: "tool",
     icon: "assets/icons/qrbarcode.png",
     screenshot: {
       ko: "assets/screenshots/qrbarcode_ko.png",
@@ -404,6 +419,7 @@ const APPS = [
     }
   },
   {
+    group: "tool",
     icon: "assets/icons/easyshift.png",
     screenshot: {
       ko: "assets/screenshots/easyshift_ko.png",
@@ -433,6 +449,7 @@ const APPS = [
     }
   },
   {
+    group: "life",
     icon: "assets/icons/easypedometer.png",
     screenshot: {
       ko: "assets/screenshots/easypedometer_ko.png",
@@ -462,6 +479,7 @@ const APPS = [
     }
   },
   {
+    group: "life",
     icon: "assets/icons/ledscroll.png",
     screenshot: {
       ko: "assets/screenshots/ledscroll_ko.png",
@@ -491,6 +509,7 @@ const APPS = [
     }
   },
   {
+    group: "life",
     icon: "assets/icons/easyconverter.png",
     screenshot: {
       ko: "assets/screenshots/easyconverter_ko.png",
@@ -520,6 +539,7 @@ const APPS = [
     }
   },
   {
+    group: "life",
     icon: "assets/icons/smartlight.png",
     screenshot: {
       ko: "assets/screenshots/smartlight_ko.png",
@@ -549,6 +569,7 @@ const APPS = [
     }
   },
   {
+    group: "life",
     icon: "assets/icons/easymagnifier.png",
     screenshot: {
       ko: "assets/screenshots/easymagnifier_ko.png",
@@ -578,6 +599,7 @@ const APPS = [
     }
   },
   {
+    group: "life",
     icon: "assets/icons/easycounter.png",
     screenshot: {
       ko: "assets/screenshots/easycounter_ko.png",
@@ -607,6 +629,7 @@ const APPS = [
     }
   },
   {
+    group: "life",
     icon: "assets/icons/easylevel.png",
     screenshot: {
       ko: "assets/screenshots/easylevel_ko.png",
@@ -640,20 +663,24 @@ const APPS = [
 let currentLang = "ko";
 let currentFilter = "all";
 
-function isGameApp(app) {
-  if (app.type) return app.type === "game";
-  return Boolean(app.en && app.en.category && app.en.category.startsWith("Games"));
+function getAppGroup(app) {
+  if (app.group) return app.group;
+  if (app.en && app.en.category && app.en.category.startsWith("Games")) return "game";
+  return "life";
 }
 
 function updateFilterCounts() {
   const visible = APPS.filter((app) => !app.hidden);
-  const gameCount = visible.filter(isGameApp).length;
-  const appCount = visible.length - gameCount;
+  const toolCount = visible.filter((app) => getAppGroup(app) === "tool").length;
+  const lifeCount = visible.filter((app) => getAppGroup(app) === "life").length;
+  const gameCount = visible.filter((app) => getAppGroup(app) === "game").length;
   const allEl = document.getElementById("count-all");
-  const appEl = document.getElementById("count-app");
+  const toolEl = document.getElementById("count-tool");
+  const lifeEl = document.getElementById("count-life");
   const gameEl = document.getElementById("count-game");
   if (allEl) allEl.textContent = String(visible.length);
-  if (appEl) appEl.textContent = String(appCount);
+  if (toolEl) toolEl.textContent = String(toolCount);
+  if (lifeEl) lifeEl.textContent = String(lifeCount);
   if (gameEl) gameEl.textContent = String(gameCount);
 }
 
@@ -698,9 +725,8 @@ function renderApps(lang) {
   const t = I18N[lang];
   const filtered = APPS.filter((app) => {
     if (app.hidden) return false;
-    if (currentFilter === "game") return isGameApp(app);
-    if (currentFilter === "app") return !isGameApp(app);
-    return true;
+    if (currentFilter === "all") return true;
+    return getAppGroup(app) === currentFilter;
   });
   grid.innerHTML = filtered.map((app) => {
     const info = app[lang];
