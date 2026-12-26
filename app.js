@@ -3,6 +3,9 @@ const I18N = {
     hero_title: "일상을 편하게 만드는 실용적인 앱",
     hero_desc: "복잡함은 덜어내고 꼭 필요한 기능만 담은 안드로이드 유틸리티 앱을 만듭니다.",
     apps_title: "앱 목록",
+    filter_all: "전체",
+    filter_app: "유틸리티 앱",
+    filter_game: "게임",
     store_btn: "Google Play",
     privacy_link: "개인정보처리방침",
     footer_rights: "All rights reserved.",
@@ -12,6 +15,9 @@ const I18N = {
     hero_title: "Simple & Practical Utility Apps",
     hero_desc: "Lightweight Android utility apps focused on essential features without the clutter.",
     apps_title: "Apps",
+    filter_all: "All",
+    filter_app: "Utility Apps",
+    filter_game: "Games",
     store_btn: "Google Play",
     privacy_link: "Privacy Policy",
     footer_rights: "All rights reserved.",
@@ -75,6 +81,35 @@ const APPS = [
         "Auto-detect 50+ languages completely offline on your device",
         "Smart crop, 90° rotation, and one-tap broken line merging",
         "Instant edit, copy, share, TXT export & local scan history"
+      ]
+    }
+  },
+  {
+    icon: "assets/icons/tripletile.png",
+    screenshot: {
+      ko: "assets/screenshots/tripletile_ko.png",
+      en: "assets/screenshots/tripletile_en.png"
+    },
+    packageId: "com.muhons.tripletile",
+    privacyUrl: "privacy_policy_tripletile.html",
+    ko: {
+      name: "트리플 타일",
+      category: "게임 / 퍼즐",
+      desc: "손에 가려지지 않는 상단 7칸 트레이로 즐기는 따뜻한 3타일 매치 힐링 퍼즐 게임입니다.",
+      features: [
+        "100% 솔버 검증된 200개 스테이지와 24종 선명한 감성 타일",
+        "보태니컬·베이커리·크리스탈·별빛 호수 4가지 챕터 테마 및 BGM",
+        "시간·하트 제한 및 강제 전면 광고 없이 오프라인 자유 플레이"
+      ]
+    },
+    en: {
+      name: "Triple Tile",
+      category: "Games / Puzzle",
+      desc: "A warm botanical 3-tile match puzzle game with a thumb-free top 7-slot bamboo tray.",
+      features: [
+        "200 solver-verified stages with 24 crisp illustrated tiles",
+        "4 unlockable scenic chapters & soothing puzzle BGM tracks",
+        "No timers, no energy limits, and full offline play anytime"
       ]
     }
   },
@@ -307,35 +342,6 @@ const APPS = [
         "Classic mode, 100 Adventure stages, and Daily Challenge calendar",
         "Smart drag offset with tactical Reroll & 3x3 Bomb boosters",
         "3 cozy woodcraft themes (Oak, Walnut, Emerald) & acoustic audio"
-      ]
-    }
-  },
-  {
-    icon: "assets/icons/tripletile.png",
-    screenshot: {
-      ko: "assets/screenshots/tripletile_ko.png",
-      en: "assets/screenshots/tripletile_en.png"
-    },
-    packageId: "com.muhons.tripletile",
-    privacyUrl: "privacy_policy_tripletile.html",
-    ko: {
-      name: "트리플 타일",
-      category: "게임 / 퍼즐",
-      desc: "손에 가려지지 않는 상단 7칸 트레이로 즐기는 따뜻한 3타일 매치 힐링 퍼즐 게임입니다.",
-      features: [
-        "100% 솔버 검증된 200개 스테이지와 24종 선명한 감성 타일",
-        "보태니컬·베이커리·크리스탈·별빛 호수 4가지 챕터 테마 및 BGM",
-        "시간·하트 제한 및 강제 전면 광고 없이 오프라인 자유 플레이"
-      ]
-    },
-    en: {
-      name: "Triple Tile",
-      category: "Games / Puzzle",
-      desc: "A warm botanical 3-tile match puzzle game with a thumb-free top 7-slot bamboo tray.",
-      features: [
-        "200 solver-verified stages with 24 crisp illustrated tiles",
-        "4 unlockable scenic chapters & soothing puzzle BGM tracks",
-        "No timers, no energy limits, and full offline play anytime"
       ]
     }
   },
@@ -632,6 +638,24 @@ const APPS = [
 ];
 
 let currentLang = "ko";
+let currentFilter = "all";
+
+function isGameApp(app) {
+  if (app.type) return app.type === "game";
+  return Boolean(app.en && app.en.category && app.en.category.startsWith("Games"));
+}
+
+function updateFilterCounts() {
+  const visible = APPS.filter((app) => !app.hidden);
+  const gameCount = visible.filter(isGameApp).length;
+  const appCount = visible.length - gameCount;
+  const allEl = document.getElementById("count-all");
+  const appEl = document.getElementById("count-app");
+  const gameEl = document.getElementById("count-game");
+  if (allEl) allEl.textContent = String(visible.length);
+  if (appEl) appEl.textContent = String(appCount);
+  if (gameEl) gameEl.textContent = String(gameCount);
+}
 
 function detectLanguage() {
   const saved = localStorage.getItem("muhons_lang");
@@ -672,7 +696,13 @@ function closeModal() {
 function renderApps(lang) {
   const grid = document.getElementById("app-grid");
   const t = I18N[lang];
-  grid.innerHTML = APPS.filter((app) => !app.hidden).map((app) => {
+  const filtered = APPS.filter((app) => {
+    if (app.hidden) return false;
+    if (currentFilter === "game") return isGameApp(app);
+    if (currentFilter === "app") return !isGameApp(app);
+    return true;
+  });
+  grid.innerHTML = filtered.map((app) => {
     const info = app[lang];
     const storeUrl = `https://play.google.com/store/apps/details?id=${app.packageId}`;
     const shotUrl = typeof app.screenshot === "string" ? app.screenshot : app.screenshot[lang];
@@ -731,6 +761,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("year").textContent = new Date().getFullYear();
 
   const initialLang = detectLanguage();
+  updateFilterCounts();
   applyLanguage(initialLang);
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
@@ -738,6 +769,18 @@ document.addEventListener("DOMContentLoaded", () => {
       const selected = btn.getAttribute("data-lang");
       localStorage.setItem("muhons_lang", selected);
       applyLanguage(selected);
+    });
+  });
+
+  document.querySelectorAll(".filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      currentFilter = btn.getAttribute("data-filter") || "all";
+      document.querySelectorAll(".filter-btn").forEach((b) => {
+        const isActive = b === btn;
+        b.classList.toggle("active", isActive);
+        b.setAttribute("aria-selected", isActive ? "true" : "false");
+      });
+      renderApps(currentLang);
     });
   });
 

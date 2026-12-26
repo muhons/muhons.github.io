@@ -7,7 +7,7 @@
   <meta name="description" content="Muhons official website. Simple, fast, and reliable Android utility apps.">
   <link rel="icon" type="image/png" href="assets/icons/favicon.png">
   <link rel="apple-touch-icon" href="assets/icons/favicon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261226">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +35,23 @@
 
     <section class="apps-section">
       <div class="container">
-        <h2 class="section-title" data-i18n="apps_title">앱 목록</h2>
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="apps_title">앱 목록</h2>
+          <div class="filter-tabs" role="tablist" aria-label="App category filter">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              <span data-i18n="filter_all">전체</span>
+              <span class="filter-count" id="count-all"></span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="app" role="tab" aria-selected="false">
+              <span data-i18n="filter_app">유틸리티 앱</span>
+              <span class="filter-count" id="count-app"></span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="game" role="tab" aria-selected="false">
+              <span data-i18n="filter_game">게임</span>
+              <span class="filter-count" id="count-game"></span>
+            </button>
+          </div>
+        </div>
         <div id="app-grid" class="app-grid"></div>
       </div>
     </section>
@@ -73,6 +89,6 @@
     </div>
   </div>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=20261226"></script>
 </body>
 </html>
