@@ -30,6 +30,66 @@ const I18N = {
 const APPS = [
   {
     group: "tool",
+    icon: "assets/icons/simpleledger.png",
+    screenshot: {
+      ko: "assets/screenshots/simpleledger_ko.png",
+      en: "assets/screenshots/simpleledger_en.png"
+    },
+    packageId: "com.muhons.simpleledger",
+    privacyUrl: "privacy_policy_simpleledger.html",
+    ko: {
+      name: "간편 가계부",
+      category: "도구 / 생산성",
+      desc: "계좌 연동이나 문자 권한 없이 3초 계산기 입력으로 매일의 수입·지출을 기록하는 오프라인 가계부입니다.",
+      features: [
+        "사칙연산 계산기 키패드로 3초 빠른 입력 및 연속 입력 지원",
+        "월간 요약·예산 진행률, 월간 달력 뷰, 도넛 차트 통계 제공",
+        "100% 오프라인 기기 저장, 다중 통화 및 JSON 백업·복원 지원"
+      ]
+    },
+    en: {
+      name: "Simple Ledger",
+      category: "Tools / Productivity",
+      desc: "A clean, fast, 100% offline personal expense tracker with 3-second calculator keypad entry.",
+      features: [
+        "3-second quick entry with built-in calculator keypad (+ − × ÷)",
+        "Monthly summary, budget progress, calendar view & donut chart stats",
+        "100% offline with zero SMS/bank permissions & JSON backup/restore"
+      ]
+    }
+  },
+  {
+    group: "game",
+    icon: "assets/icons/woodnumber.png",
+    screenshot: {
+      ko: "assets/screenshots/woodnumber_ko.png",
+      en: "assets/screenshots/woodnumber_en.png"
+    },
+    packageId: "com.muhons.woodnumber",
+    privacyUrl: "privacy_policy_woodnumber.html",
+    ko: {
+      name: "우드 넘버",
+      category: "게임 / 퍼즐",
+      desc: "따뜻한 원목 감성과 경쾌한 손맛으로 즐기는 3×3~8×8 클래식 숫자 슬라이딩 퍼즐 게임입니다.",
+      features: [
+        "3×3부터 마스터 8×8까지 6가지 보드 크기 잠금 없이 무료 개방",
+        "원탭 멀티 슬라이드 조작, 100% 풀리는 보드 및 스마트 힌트",
+        "일일 챌린지 달력 도장, 3가지 원목 테마 및 오프라인 지원"
+      ]
+    },
+    en: {
+      name: "Wood Number",
+      category: "Games / Puzzle",
+      desc: "Classic handcrafted wooden sliding number puzzle from 3×3 to 8×8 with Daily Challenge.",
+      features: [
+        "All 6 board sizes unlocked (3×3 to 8×8) with 100% solvable boards",
+        "Smooth one-tap multi-tile slide, drag controls & instant smart hints",
+        "Daily Challenge calendar stamps, 3 wood themes & full offline play"
+      ]
+    }
+  },
+  {
+    group: "tool",
     icon: "assets/icons/multitimer.png",
     screenshot: {
       ko: "assets/screenshots/multitimer_ko.png",
